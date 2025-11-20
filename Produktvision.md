@@ -1,1 +1,5 @@
-noch to do
+**Vision**
+**Zielgruppe**
+**Needs**
+**Product**
+**Business Goals**
