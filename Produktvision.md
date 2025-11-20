@@ -1,5 +1,6 @@
 * **Vision**
-* **Zielgruppe**
+* **Zielgruppe** --> Personas erklören
+
 * **Needs**
 * **Product**
 * **Business Goals**
